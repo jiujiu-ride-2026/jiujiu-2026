@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027九号用户大会 · 问卷填写</title>
+<style>
+  :root{
+    --red:#ff000a; --ink:#333; --muted:#8a8a8a;
+    --line:#ececec; --bg:#fff;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--ink);
+    -webkit-font-smoothing:antialiased;min-height:100vh;
+  }
+  .wrap{max-width:600px;margin:0 auto;padding:0 0 64px}
+  .kv{display:block;width:100%;height:auto}
+  .body{padding:44px 24px 0}
+  .kicker{
+    font-size:11px;letter-spacing:3px;color:var(--red);
+    text-transform:uppercase;text-align:center;margin-bottom:14px;
+  }
+  .lead{text-align:center;font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:36px}
+  .card{
+    display:block;text-decoration:none;color:inherit;
+    background:#fff;border:1px solid var(--line);border-radius:16px;
+    padding:30px 26px;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+    box-shadow:0 8px 28px rgba(0,0,0,.04);
+  }
+  .card:hover,.card:active{
+    transform:translateY(-2px);border-color:var(--red);
+    box-shadow:0 14px 36px rgba(255,0,10,.10);
+  }
+  .idx{font-size:11px;letter-spacing:2px;color:var(--red);margin-bottom:12px}
+  .card h2{font-size:21px;font-weight:600;letter-spacing:.5px;line-height:1.5;margin-bottom:10px}
+  .card p{font-size:13px;color:var(--muted);line-height:1.8}
+  .go{
+    display:inline-flex;align-items:center;gap:8px;margin-top:22px;
+    font-size:13px;font-weight:600;color:#fff;background:var(--red);
+    padding:10px 20px;border-radius:24px;
+  }
+  .go::after{content:"→";font-size:15px;transition:transform .2s ease}
+  .card:hover .go::after{transform:translateX(4px)}
+  .spectrum{
+    height:4px;width:56px;margin:52px auto 0;border-radius:4px;
+    background:linear-gradient(90deg,#fd8e25,#ff8059,#feb626,#b7e4a8,#a8dfe0);
+  }
+  footer{
+    text-align:center;margin-top:18px;font-size:11px;
+    color:var(--muted);letter-spacing:.8px;line-height:2;
+  }
+  @media(max-width:380px){
+    .body{padding:36px 18px 0}
+    .card{padding:26px 20px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="kv" src="kv.jpg" alt="2027九号用户大会 · 同行 向更好">
+  <div class="body">
+    <div class="kicker">Ninebot User Conference 2027</div>
+    <p class="lead">点击下方卡片，进入问卷填写</p>
+
+    <a class="card" href="https://segway-ninebot.feishu.cn/share/base/form/shrcndshOhdJqJ0OzL3CD7S0ZRh">
+      <div class="idx">01 / 大会问卷</div>
+      <h2>2027九号用户大会</h2>
+      <p>填写下方问卷，完成大会信息登记与反馈。</p>
+      <span class="go">进入填写</span>
+    </a>
+
+    <div class="spectrum"></div>
+    <footer>扫码进入 · 本页面仅作跳转引导，不存储任何填写数据</footer>
+  </div>
+</div>
+</body>
+</html>
